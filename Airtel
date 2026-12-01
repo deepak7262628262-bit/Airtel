@@ -410,7 +410,7 @@
 {
         "device_id": "6285ee283a8eef96",
         "key": "d65",
-        "expirydate": "23-11-2026",
+        "expirydate": "30-12-2026",
         "Allowoffline": false
     },
 {
@@ -498,9 +498,9 @@
         "Allowoffline": false
     },
 {
-        "device_id": "828527b9fe1aff11",
+        "device_id": "16827f7066e17e06",
         "key": "d80",
-        "expirydate": "14-08-2026",
+        "expirydate": "30-12-2026",
         "Allowoffline": false
     },
 {
